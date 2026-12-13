@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mr-hoodie-studio-v3';
+const CACHE_NAME = 'mr-hoodie-studio-v5';
 const CORE_ASSETS = [
   './',
   './index.html',
